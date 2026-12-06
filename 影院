@@ -82,17 +82,17 @@
       "api": "http://191.40.47.125:5656//py/稀饭聚合.py"
     },
     {
-      "key": "木偶",
-      "name": "木偶 ｜ 4K",
+      "key": "网盘搜索4K.py",
+      "name": "网盘聚合免扫 | 4K",
       "type": 3,
-      "api": "https://www.muoua.top/index.php",
-      
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1
-       
-},
+      "api": "http://191.40.47.125:5656/py/网盘搜索4K.py"
+    },
+    {
+      "key": "免扫",
+      "name": "木偶网盘免扫 | 4K",
+      "type": 3,
+      "api": "http://191.40.47.125:5656/py/木偶免登录夸克UC_优化版.py"
+    },
     {
       "key": "qq",
       "name": "主·QQ4K",
