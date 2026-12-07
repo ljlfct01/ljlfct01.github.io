@@ -65,7 +65,16 @@
             "quickSearch": 1,
             "filterable": 1
         },
-
+      {
+            "key": "聚盘影视",
+            "name": "聚盘",
+            "type": 3,
+            "api": "http://103.236.73.178:40782/mob/lib/%E8%81%9A%E5%90%88.py",
+            "timeout": 10,
+            "searchable": 1,
+            "quickSearch": 0,
+            "changeable": 0
+        },
     {
       "key": "网盘搜索4K.py",
       "name": "网盘聚合免扫 | 4K",
@@ -144,7 +153,7 @@
     {
       "name": "4K解析",
       "type": "1",
-      "url": "https://jx.xiaofengtv.com/?4k&key=bhimnopvwDHJKUXYZ4&url=",
+      "url": "https://4kzj.lyyytv.cn/api/index?parsesId=10&appid=10001&videoUrl=",
       "ext": {
         "flag": [
           "qq",
