@@ -3,6 +3,17 @@
   "logo": "https://file.icve.com.cn/file_doc/945/35/EC508FBD046D33EC4832BB76B63B6C94.gif",
   "wallpaper": "http://127.0.0.1:9978/proxy?do=AowuWapper&mode=2",
   "sites": [
+     {
+      "key": "鍗庤鐣 ",
+      "name": "华人TV",
+      "type": 3,
+      "playerType": "2",
+      "api": "csp_Huashijie",
+      "searchable": 1,
+      "quickSearch": 1,
+      "jar": "https://api.huashijie.tv/jar/hsj9.jar;md5;c01b95e6ed38bc55356282a89609de3d",
+      "filterable": 1
+    },
     {
       "key": "fgd",
       "name": "希尔👑4K①",
