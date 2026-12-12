@@ -1,0 +1,410 @@
+{
+  "sites": [
+     {
+      "key": "鍗庤鐣 ",
+      "name": "馃崕鍗庤鐣 ",
+      "type": 3,
+      "playerType": "2",
+      "api": "csp_Huashijie",
+      "searchable": 1,
+      "quickSearch": 1,
+      "jar": "https://api.huashijie.tv/jar/hsj9.jar;md5;c01b95e6ed38bc55356282a89609de3d",
+      "filterable": 1
+    }
+  ],
+  "spider": "https://api.huashijie.tv/jar/hsj9.jar;md5;c01b95e6ed38bc55356282a89609de3d",
+  "wallpaper": "http://www.kf666888.cn/api/tvbox/img",
+  "lives": [
+    {
+      "name": "娴峰涓撶嚎锛堝唴鍦扮鐢 )",
+      "type": 0,
+      "url": "http://194.147.100.173/box/tvzb99.php?uid=l1.AuYaFyX8F7wEp92UwF8iPSWz8TYUZV5N2JNH8nkItnh7R2MANDA",
+      "playerType": 2,
+      "ua": "okhttp/5.0.0-alpha.14",
+      "epg": "http://cdn.1678520.xyz/epg/?ch={name}&date={date}",
+      "logo": "https://epg.112114.xyz/logo/{name}.png"
+    },
+    {
+      "name": "鍗庤鐣岀嚎璺憼",
+      "type": 0,
+      "url": "http://194.147.100.173/box/tvzb991.php?uid=l1.AuYaFyX8F7wEp92UwF8iPSWz8TYUZV5N2JNH8nkItnh7R2MANDA",
+      "playerType": 2,
+      "ua": "okhttp/5.0.0-alpha.14",
+      "epg": "http://cdn.1678520.xyz/epg/?ch={name}&date={date}",
+      "logo": "https://epg.112114.xyz/logo/{name}.png"
+    }
+  ],
+  "parses": [
+    {
+      "name": "瑙ｆ瀽鑱氬悎",
+      "type": 3,
+      "url": "Demo"
+    },
+    {
+      "name": "Json骞跺彂",
+      "type": 2,
+      "url": "Parallel"
+    },
+    {
+      "name": "Json杞",
+      "type": 2,
+      "url": "Sequence"
+    },
+    {
+      "name": "瑙ｆ瀽1",
+      "type": 1,
+      "url": "http://106.52.18.38/jx203.php?url="
+    },
+    {
+      "name": "瑙ｆ瀽2",
+      "type": 1,
+      "url": "http://106.52.18.38/jx009.php?url=",
+      "ext": {
+        "flag": [
+          "qq",
+          "鑵捐",
+          "qiyi",
+          "鐖卞鑹 ",
+          "濂囪壓",
+          "youku",
+          "浼橀叿",
+          "mgtv",
+          "鑺掓灉",
+          "letv",
+          "涔愯",
+          "pptv",
+          "PPTV",
+          "sohu",
+          "bilibili",
+          "鍝斿摡鍝斿摡",
+          "鍝斿摡"
+        ],
+        "header": {
+          "User-Agent": "okhttp/4.1.0"
+        }
+      }
+    },
+    {
+      "name": "瑙ｆ瀽3",
+      "type": 0,
+      "url": "http://106.52.18.38/jx203.php?url=",
+      "ext": {
+        "flag": [
+          "qq",
+          "qiyi",
+          "mgtv",
+          "youku",
+          "letv",
+          "sohu",
+          "xigua",
+          "1905",
+          "浼樻挱绾胯矾",
+          "鑵炬挱绾胯矾"
+        ],
+        "header": {
+          "User-Agent": "Dart/2.14 (dart:io)"
+        }
+      }
+    },
+    {
+      "name": "瑙ｆ瀽4",
+      "type": 0,
+      "url": "http://106.52.18.38/jx203.php?url="
+    },
+    {
+      "name": "瑙ｆ瀽5",
+      "type": 1,
+      "url": "http://106.52.18.38/jx203.php?url="
+    },
+    {
+      "name": "瑙ｆ瀽6",
+      "type": 1,
+      "url": "http://47.97.154.252/letv.php?url="
+    },
+    {
+      "name": "瑙ｆ瀽7",
+      "type": 0,
+      "url": "https://jx.m3u8.tv/jiexi/?url="
+    },
+    {
+      "name": "瑙ｆ瀽8",
+      "type": 0,
+      "url": "https://okjx.cc/?url="
+    },
+    {
+      "name": "瑙ｆ瀽9",
+      "type": 1,
+      "url": ""
+    },
+    {
+      "name": "瑙ｆ瀽10",
+      "type": 0,
+      "url": "https://jx.xmflv.com/?url="
+    },
+    {
+      "name": "瑙ｆ瀽11",
+      "type": 1,
+      "url": "http://47.97.154.252/iqiyi.php?url="
+    },
+    {
+      "name": "瑙ｆ瀽12",
+      "type": 1,
+      "url": "http://47.97.154.252/youku.php?url="
+    },
+    {
+      "name": "瑙ｆ瀽13",
+      "type": 0,
+      "url": "http://api.wpsseo.cn/?v="
+    },
+    {
+      "name": "瑙ｆ瀽14",
+      "type": 0,
+      "url": "https://go.yh0523.cn/y.cy?url="
+    },
+    {
+      "name": "瑙ｆ瀽15",
+      "type": 1,
+      "url": "http://47.97.154.252/iqiyi.php?url="
+    },
+    {
+      "name": "瑙ｆ瀽16",
+      "type": 1,
+      "url": "http://47.97.154.252/vqq/vqq.php?url="
+    }
+  ],
+  "flags": [
+    "youku",
+    "qq",
+    "iqiyi",
+    "qiyi",
+    "letv",
+    "sohu",
+    "tudou",
+    "pptv",
+    "mgtv",
+    "wasu",
+    "bilibili",
+    "renrenmi"
+  ],
+  "ijk": [
+    {
+      "group": "杞В鐮 ",
+      "options": [
+        {
+          "category": 4,
+          "name": "opensles",
+          "value": "0"
+        },
+        {
+          "category": 4,
+          "name": "overlay-format",
+          "value": "842225234"
+        },
+        {
+          "category": 4,
+          "name": "framedrop",
+          "value": "1"
+        },
+        {
+          "category": 4,
+          "name": "soundtouch",
+          "value": "1"
+        },
+        {
+          "category": 4,
+          "name": "start-on-prepared",
+          "value": "1"
+        },
+        {
+          "category": 1,
+          "name": "http-detect-range-support",
+          "value": "0"
+        },
+        {
+          "category": 1,
+          "name": "fflags",
+          "value": "fastseek"
+        },
+        {
+          "category": 2,
+          "name": "skip_loop_filter",
+          "value": "48"
+        },
+        {
+          "category": 4,
+          "name": "reconnect",
+          "value": "1"
+        },
+        {
+          "category": 4,
+          "name": "enable-accurate-seek",
+          "value": "0"
+        },
+        {
+          "category": 4,
+          "name": "mediacodec",
+          "value": "0"
+        },
+        {
+          "category": 4,
+          "name": "mediacodec-auto-rotate",
+          "value": "0"
+        },
+        {
+          "category": 4,
+          "name": "mediacodec-handle-resolution-change",
+          "value": "0"
+        },
+        {
+          "category": 4,
+          "name": "mediacodec-hevc",
+          "value": "0"
+        },
+        {
+          "category": 1,
+          "name": "dns_cache_timeout",
+          "value": "600000000"
+        }
+      ]
+    },
+    {
+      "group": "纭В鐮 ",
+      "options": [
+        {
+          "category": 4,
+          "name": "opensles",
+          "value": "0"
+        },
+        {
+          "category": 4,
+          "name": "overlay-format",
+          "value": "842225234"
+        },
+        {
+          "category": 4,
+          "name": "framedrop",
+          "value": "1"
+        },
+        {
+          "category": 4,
+          "name": "soundtouch",
+          "value": "1"
+        },
+        {
+          "category": 4,
+          "name": "start-on-prepared",
+          "value": "1"
+        },
+        {
+          "category": 1,
+          "name": "http-detect-range-support",
+          "value": "0"
+        },
+        {
+          "category": 1,
+          "name": "fflags",
+          "value": "fastseek"
+        },
+        {
+          "category": 2,
+          "name": "skip_loop_filter",
+          "value": "48"
+        },
+        {
+          "category": 4,
+          "name": "reconnect",
+          "value": "1"
+        },
+        {
+          "category": 4,
+          "name": "enable-accurate-seek",
+          "value": "0"
+        },
+        {
+          "category": 4,
+          "name": "mediacodec",
+          "value": "1"
+        },
+        {
+          "category": 4,
+          "name": "mediacodec-auto-rotate",
+          "value": "1"
+        },
+        {
+          "category": 4,
+          "name": "mediacodec-handle-resolution-change",
+          "value": "1"
+        },
+        {
+          "category": 4,
+          "name": "mediacodec-hevc",
+          "value": "1"
+        },
+        {
+          "category": 1,
+          "name": "dns_cache_timeout",
+          "value": "600000000"
+        }
+      ]
+    }
+  ],
+  "ads": [
+    "mimg.0c1q0l.cn",
+    "www.googletagmanager.com",
+    "www.google-analytics.com",
+    "mc.usihnbcq.cn",
+    "mg.g1mm3d.cn",
+    "mscs.svaeuzh.cn",
+    "cnzz.hhttm.top",
+    "tp.vinuxhome.com",
+    "cnzz.mmstat.com",
+    "www.baihuillq.com",
+    "s23.cnzz.com",
+    "z3.cnzz.com",
+    "c.cnzz.com",
+    "stj.v1vo.top",
+    "z12.cnzz.com",
+    "img.mosflower.cn",
+    "tips.gamevvip.com",
+    "ehwe.yhdtns.com",
+    "xdn.cqqc3.com",
+    "www.jixunkyy.cn",
+    "sp.chemacid.cn",
+    "hm.baidu.com",
+    "s9.cnzz.com",
+    "z6.cnzz.com",
+    "um.cavuc.com",
+    "mav.mavuz.com",
+    "wofwk.aoidf3.com",
+    "z5.cnzz.com",
+    "xc.hubeijieshikj.cn",
+    "tj.tianwenhu.com",
+    "xg.gars57.cn",
+    "k.jinxiuzhilv.com",
+    "cdn.bootcss.com",
+    "ppl.xunzhuo123.com",
+    "xomk.jiangjunmh.top",
+    "img.xunzhuo123.com",
+    "z1.cnzz.com",
+    "s13.cnzz.com",
+    "xg.huataisangao.cn",
+    "z7.cnzz.com",
+    "xg.huataisangao.cn",
+    "z2.cnzz.com",
+    "s96.cnzz.com",
+    "q11.cnzz.com",
+    "thy.dacedsfa.cn",
+    "xg.whsbpw.cn",
+    "s19.cnzz.com",
+    "z8.cnzz.com",
+    "s4.cnzz.com",
+    "f5w.as12df.top",
+    "ae01.alicdn.com",
+    "www.92424.cn",
+    "k.wudejia.com",
+    "vivovip.mmszxc.top",
+    "qiu.xixiqiu.com",
+    "cdnjs.hnfenxun.com",
+    "cms.qdwght.com"
+  ]
+}
