@@ -114,7 +114,16 @@
      {"key": "4k5","name": "zhibo5","type": 3,"api": "https://pan.szfx.top/down.php/12cb6d9dafbf1303bf9408edc1b108e6.py"}
   ],
   "lives": [
- 
+    {
+      "name": "天下",
+      "url": "http://43.249.195.13:10213/zuixin.txt",
+      "playerType": 3,
+      "playerUserAgent": "qukan",
+      "type": 0,
+      "ua": "okhttp/3.15",
+      "epg": "http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}",
+      "logo": "https://epg.112114.xyz/logo/{name}.png"
+    }
 
 
   ],
