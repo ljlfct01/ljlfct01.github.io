@@ -14,17 +14,7 @@
       "jar": "https://api.huashijie.tv/jar/hsj9.jar;md5;c01b95e6ed38bc55356282a89609de3d",
       "filterable": 1
     },
-        {
-      "key": "小苹果",
-      "name": "🍎苹果源",
-      "type": 3,
-      "api": "csp_LiteApple",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "jar": "https://j.haotv.app/jar/hsj9.jar;md5;4bb09a52bedbe02d937b1f4d30ec5868",
-      "playerType": "2"
-    },
+
     {
       "key": "fgd",
       "name": "希尔👑4K①",
@@ -91,8 +81,11 @@
             "key": "聚盘影视",
             "name": "聚盘",
             "type": 3,
-            "api": "http://43.249.195.224:8866/asdasd/py/%E8%A7%82%E5%BD%B1.py"
-           
+            "api": "http://103.236.73.178:40782/mob/lib/%E8%81%9A%E5%90%88.py",
+            "timeout": 10,
+            "searchable": 1,
+            "quickSearch": 0,
+            "changeable": 0
         },
     {
       "key": "免扫",
