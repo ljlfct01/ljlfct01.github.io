@@ -58,7 +58,11 @@
     "iill.top"
   ],
       "parses": [
-
+   {
+      "name": " 聚合",
+      "type": 3,
+      "url": "Web"
+    },   
 
     {
       "name": "影探",
@@ -66,10 +70,28 @@
       "url": "http://4kzj.lyyytv.cn/api/index?parsesId=10&appid=10001&videoUrl="
     },
         {
-      "name": "影探2",
-      "type": 1,
-      "url": "https://4kzj.lyyytv.cn/api/index?parsesId=9&appid=10001&videoUrl="
+      "name": "4K解析",
+      "type": "1",
+      "url": "https://4kzj.lyyytv.cn/api/index?parsesId=9&appid=10001&videoUrl=",
+      "ext": {
+        "flag": [
+          "qq",
+          "腾讯",
+          "qiyi",
+          "爱奇艺",
+          "奇异",
+          "iqiyi",
+          "youku",
+          "优酷",
+          "bilibili",
+          "哔哩哔哩",
+          "yk",
+          "mgtv",
+          "芒果"
+        ]
+      }
     }
+
 
   ],
   "rules": [
