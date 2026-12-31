@@ -2,24 +2,17 @@
   "spider": "",
   "wallpaper": "",
   "sites": [
-     {
-            "key": "白yt",
-            "name": "影探",
-            "playerType": 2,
-            "type": 3,
-            "api": "http://43.249.195.13:10213/pyxin/%E8%81%9A%E5%90%884K.py"
-        }, 
-
-              {
-            "key": "懂帝影视",
-            "name": "懂帝",
-            "type": 3,
-            "api": "http://103.236.73.178:40782/mob/lib/%E6%87%82%E7%89%87%E5%B8%9D.py",
-            "timeout": 10,
-            "searchable": 1,
-            "quickSearch": 0,
-            "changeable": 0
-        },
+   {
+  "key": "CAIJI影探",
+  "name": "聚合4k",
+  "type": 4,
+  "playerType": 2,
+  "api": "https://yadong1.fy.takin.cc/采集/cai3.php",
+ "searchable": 1,
+  "quickSearch": 1,
+  "filterable": 1,
+  "ext": ""
+}, 
     {
       "key": "芒果视频",
       "name": "👑┃芒果┃4K",
