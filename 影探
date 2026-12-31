@@ -82,14 +82,19 @@
       "parses": [
 
     {
-      "name": "4k",
+      "name": "影探",
       "type": 1,
       "url": "https://jwh.lcytv.cn/api/index?parsesId=6&appid=10001&videoUrl="
     },
+        {
+      "name": "影探2",
+      "type": 1,
+      "url": "http://dbc.lyyytv.cn/api/index?parsesId=7&appid=10001&videoUrl="
+    },
     {
-      "name": "4K解析",
+      "name": "4K",
       "type": "1",
-      "url": "http://dbc.lyyytv.cn/api/index?parsesId=7&appid=10001&videoUrl=",
+      "url": "https://yunhai.bypbwxx.top/api/index?parsesId=2&appid=10000&videoUrl=",
       "ext": {
         "flag": [
           "qq",
